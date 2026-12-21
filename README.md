@@ -13,7 +13,7 @@ A lightweight, zero-dependency Python CLI for practicing vocabulary with the **S
 ## Quick Start
 
 ```bash
-git clone [https://github.com/sinasix4-hash/vocab-sm2.git](https://github.com/sinasix4-hash/vocab-sm2.git)
+git clone https://github.com/sinasix4-hash/vocab-sm2.git
 cd vocab-sm2
 
 # Review cards due today
@@ -30,3 +30,37 @@ python3 vocab_sm2.py stats decks/en-tr.json
 
 # List all cards and next due dates
 python3 vocab_sm2.py list decks/en-tr.json
+```
+
+Optional editable install to expose the `vocab-sm2` command:
+
+```bash
+pip install -e .
+vocab-sm2 stats decks/en-tr.json
+```
+
+## Deck Format
+
+Each deck is a JSON array of card objects. Only `front` and `back` are required when adding new cards:
+
+```json
+[
+  {
+    "front": "concise",
+    "back": "özlü, kısa ve net",
+    "example": "Keep explanations concise."
+  }
+]
+```
+
+Scheduling metadata (`ease`, `interval`, `repetitions`, `due`) is filled in automatically after your first review.
+
+## Running Tests
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+## License
+
+MIT © 2026 Muhammet Ali Güler
