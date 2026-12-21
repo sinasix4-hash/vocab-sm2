@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vocab-sm2"
+version = "0.1.0"
+description = "Zero-dependency CLI vocabulary trainer using the SM-2 spaced repetition algorithm."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Muhammet Ali Güler"}
+]
+keywords = ["spaced-repetition", "sm2", "flashcards", "vocabulary", "cli"]
+
+[project.urls]
+Repository = "https://github.com/sinasix4-hash/vocab-sm2"
+
+[project.scripts]
+vocab-sm2 = "vocab_sm2:main"
+
+[tool.setuptools]
+py-modules = ["vocab_sm2"]
