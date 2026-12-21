@@ -1,0 +1,27 @@
+[
+  {
+    "front": "acquire",
+    "back": "edinmek, öğrenmek",
+    "example": "Consistent practice helps you acquire new vocabulary naturally."
+  },
+  {
+    "front": "concise",
+    "back": "özlü, kısa ve net",
+    "example": "Keep commit messages concise and descriptive."
+  },
+  {
+    "front": "resilient",
+    "back": "dayanıklı, çabuk toparlanan",
+    "example": "Well-tested codebases are more resilient to regressions."
+  },
+  {
+    "front": "ambiguous",
+    "back": "belirsiz, çok anlamlı",
+    "example": "Avoid ambiguous variable names in shared modules."
+  },
+  {
+    "front": "pragmatic",
+    "back": "uygulamacı, faydacı",
+    "example": "We chose a pragmatic design with zero external dependencies."
+  }
+]
